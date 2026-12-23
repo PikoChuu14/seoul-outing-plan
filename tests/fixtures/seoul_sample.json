@@ -1,0 +1,14 @@
+{
+  "culturalEventInfo": {
+    "RESULT": {"CODE": "INFO-000"},
+    "list_total_count": 6,
+    "row": [
+      {"TITLE": "Example exhibition", "GUNAME": "마포구", "PLACE": " Example Hall ", "CODENAME": "전시", "STRTDATE": "2026-12-23 00:00:00.0", "END_DATE": "2026-12-30 00:00:00.0", "IS_FREE": "무료", "USE_FEE": "무료", "HMPG_ADDR": "https://culture.seoul.go.kr/example?cultcode=1"},
+      {"TITLE": " Example  exhibition ", "GUNAME": "마포구", "PLACE": "Example Hall", "STRTDATE": "2026-12-23", "END_DATE": "2026-12-30", "HMPG_ADDR": "https://culture.seoul.go.kr/example?cultcode=1"},
+      {"TITLE": "Example past event", "PLACE": "Example Hall", "STRTDATE": "2026-12-10", "END_DATE": "2026-12-22", "ORG_LINK": "https://example.org/past"},
+      {"TITLE": "Example concert", "PLACE": "Example Theatre", "GUNAME": "종로구", "STRTDATE": "2026-12-23", "END_DATE": "2026-12-23", "IS_FREE": "유료", "USE_FEE": "10,000원", "ORG_LINK": "https://example.org/concert"},
+      {"TITLE": "Example invalid dates", "PLACE": "Example Hall", "STRTDATE": "2026-12-30", "END_DATE": "2026-12-24", "ORG_LINK": "https://example.org/invalid"},
+      {"TITLE": "Example future event", "PLACE": "Example Hall", "STRTDATE": "2027-01-01", "END_DATE": "2027-01-02", "IS_FREE": "", "ORG_LINK": "https://example.org/future", "HMPG_ADDR": "javascript:alert(1)"}
+    ]
+  }
+}
