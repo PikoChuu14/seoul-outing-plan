@@ -2,7 +2,7 @@
 
 A personal software engineering project for discovering things to do in Seoul and building personalized outings with AI. The goal is to make it easier to find timely pop-up stores, exhibitions, festivals and other activities without relying on manual event submissions or organizer partnerships.
 
-> Status: Early development — the discovery engine is the first milestone. Features below are planned, not yet implemented.
+> Status: Early development — the discovery engine is the first milestone. A small Python event-import prototype is available; the other features below remain planned.\n\nSee [Phase 1: event import](EVENT_IMPORT.md) for instructions, tests and source limitations.
 
 ## Planned features
 
